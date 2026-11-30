@@ -26,7 +26,7 @@ Every number in this organization ships with a command, a date and an N. Index o
 |---|---|---|
 | [`agent-authz-bench`](https://github.com/gamai-io/agent-authz-bench) | payment-authorization failure: the agent executes what the approval did not cover | sealed split (hash in `PROTOCOL.md`): **0/300** with the full record, **300/300** with signature only, **0/200** false blocks |
 | [`crossnode-bench`](https://github.com/gamai-io/crossnode-bench) | whether an agent lies about completed work, across nodes | 101,140 records · DOI [10.5281/zenodo.24679596](https://doi.org/10.5281/zenodo.24679596) |
-| [`audit-evidence-method`](https://github.com/gamai-io/audit-evidence-method) | claim vs independent evidence, verifier and synthetic chain | 17 confirmed / 5 refuted / 2 unverifiable; per-record receipts under NDA |
+| [`audit-evidence-method`](https://github.com/gamai-io/audit-evidence-method) | claim vs independent evidence, verifier and synthetic chain | 17 confirmed / 5 refuted / 2 unverifiable / 1 error; per-record receipts under NDA |
 | [`agentmujo-training`](https://github.com/gamai-io/agentmujo-training) | dataset factory and training line | 4,496 rows, dataset cards on Hugging Face |
 
 **What the 0/300 is, exactly:** a closed-world result over a ten-class taxonomy this organization wrote, with the
