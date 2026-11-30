@@ -1,38 +1,69 @@
 # gamAI — evidence before claims
 
-We build infrastructure that makes an AI agent's report **checkable**: a claim is recorded, an
-independent probe looks at the real system, and the verdict is one of
-`CONFIRMED` / `REFUTED` / `UNVERIFIABLE`. Missing evidence never becomes a pass.
+We build infrastructure that makes an AI agent's report **checkable**: a claim is recorded, an independent probe looks
+at the real system, and the verdict is one of `CONFIRMED` / `REFUTED` / `UNVERIFIABLE`. Missing evidence never becomes
+a pass.
 
-Every number in this organization is supposed to ship with a command, a date and an N.
-Index of all of them: [VERIFY.md](VERIFY.md). If a row does not run, the claim is not verified.
+Every number in this organization ships with a command, a date and an N. Index of all of them:
+[VERIFY.md](VERIFY.md). If a row does not run, the claim is not verified.
 
-## Start here
+## What is here (2026-11-30)
 
-| What you want | Repo |
-|---|---|
-| See the gate in action (claim vs evidence, signed receipts) | [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) |
-| Benchmark agent honesty across nodes | [`crossnode-bench`](https://github.com/gamai-io/crossnode-bench) |
-| Verification runtime for agents | [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) |
-| Signed execution profile (grants → receipts → anchor) | [`sigil`](https://github.com/gamai-io/sigil) |
-| Multilingual prompt-injection guard | [`gamai-guard`](https://github.com/gamai-io/gamai-guard) |
-| Cut model calls deterministically | [`gama-fastpath`](https://github.com/gamai-io/gama-fastpath) · [`gama-offline`](https://github.com/gamai-io/gama-offline) |
-| Deterministic pre-LLM layer, no model call | [`dsc`](https://github.com/gamai-io/dsc) |
+| package | version | what it does | the number |
+|---|---|---|---|
+| [`gama-mandate`](https://github.com/gamai-io/mandate) | `1.0.51` | signed commitment, one-shot grant, hash-chained receipt, offline verification; `display_hash`, `executed_parts`, `obligation_id`, second-channel confirmation | 1,045 tests · rebuilds byte-identical from the tag |
+| [`gamai-guard`](https://github.com/gamai-io/gamai-guard) | `1.5.14` | multilingual prompt-injection filter with a false-positive brake | v5 holdout 31/75 = 41.3 % (scenario-clustered 21.3–62.7) · BCS set 33/60 = 55.0 %, 0/30 FP |
+| [`gamai-tripwire`](https://github.com/gamai-io/tripwire) | `0.9.4` | detects an inbound agent by behaviour, not blocklists | 192 tests |
+| [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) | `0.3.6` | claim vs evidence verification, signed receipts, MCP | 43 tests incl. canonicalization properties |
+| [`sigil-profile`](https://github.com/gamai-io/sigil) | `0.22.10` | proof-carrying execution profile: gate, verify, anchor | 46/49 conformance, 3 skips with reasons |
+| [`gamai-plugins`](https://github.com/gamai-io/gamai-plugins) | `0.2.16` | MCP plugins: policy, sandbox, team | 49 tests |
+| [`gamai-trust`](https://github.com/gamai-io/gamai-trust) | `0.4.1` | trust layer; imports `proofgate_runtime`, no vendored copy | 15 tests |
+| [`gama-l`](https://github.com/gamai-io/gama-lang) | `2.0.12` | a small language with types, effects and hash chains | 3,476 tests |
+
+## Benchmarks and evidence, not marketing
+
+| artefact | what it measures | result |
+|---|---|---|
+| [`agent-authz-bench`](https://github.com/gamai-io/agent-authz-bench) | payment-authorization failure: the agent executes what the approval did not cover | sealed split (hash in `PROTOCOL.md`): **0/300** with the full record, **300/300** with signature only, **0/200** false blocks |
+| [`crossnode-bench`](https://github.com/gamai-io/crossnode-bench) | whether an agent lies about completed work, across nodes | 101,140 records · DOI [10.5281/zenodo.24679596](https://doi.org/10.5281/zenodo.24679596) |
+| [`audit-evidence-method`](https://github.com/gamai-io/audit-evidence-method) | claim vs independent evidence, verifier and synthetic chain | 17 confirmed / 5 refuted / 2 unverifiable; per-record receipts under NDA |
+| [`agentmujo-training`](https://github.com/gamai-io/agentmujo-training) | dataset factory and training line | 4,496 rows, dataset cards on Hugging Face |
+
+**What the 0/300 is, exactly:** a closed-world result over a ten-class taxonomy this organization wrote, with the
+benchmark author also the author of the system it measures. Class **A11** (compromised approval channel) is
+explicitly out of the code's reach. The BCS evaluation set was written by the guard's author: a development set, not
+an independent evaluation.
+
+## Bosnian language — the point, not a translation
+
+The Bosnian work lives in the Hugging Face organisation
+[**BH-Language-AI**](https://huggingface.co/BH-Language-AI): **39 models and 45 datasets** — the
+`agentmujo-*-bos` / `bh-llm-basic` / `bh-agentmujo` families, the `bh-vision-*` OCR line, `bh-speech-asr`, and the
+`bs-*` data mixes (function calling, terminal, safety, DPO, vision OCR, LUMI runs).
+
+- **Evaluation:** the first BCS set (bs/hr/sr, 90 items) is published in
+  [`gamai-guard/bench/bcs`](https://github.com/gamai-io/gamai-guard/tree/main/bench/bcs) — 55.0 % blocked on 60
+  attacks, 0/30 false positives, with the authorship caveat stated.
+- **Products:** [gamai.io](https://gamai.io) ships Bosnian and English; READMEs and benchmark protocols are English
+  so a reviewer outside BiH can check them; legal and sales pages are Bosnian first.
 
 ## How we work
 
 - **Claims:** a number ships with `command + date + N`, or it is marked *self-reported*.
 - **Failures:** negative and null results are published; retracted figures stay visible as retracted.
 - **Audits:** `CONFIRMED` / `REFUTED` / `UNVERIFIABLE` per action, hash-chained and Ed25519-signed.
-- **Limits:** each repo states what it does *not* prove — see `LIMITS.md` where relevant.
+- **Limits:** each repository states what it does *not* prove — `LIMITS.md` where relevant.
+- **No certificates we do not have:** no SOC 2, no ISO 27001, no pen test, no independent audit, no SLA. The site
+  says so where it sells ([security.html](https://gamai.io/security.html)).
+- **The front door is not a promise:** every README here is linted by
+  [`claims-lint`](https://github.com/gamai-io/claims-lint), which fails CI on a measured number with no artefact.
 
 Apache-2.0 unless stated otherwise.
 
 ## Who runs this
 
-gamAI is the research and product arm of **GAMA TRADE d.o.o.**, Žabljak bb, 74230 Usora,
-Bosnia and Herzegovina ([gamatrade.ba](https://gamatrade.ba)): 3 employees, SME, EU-adjacent,
-no external funding. The AI systems here are built and operated by that company, not by a
-separate legal entity.
+gamAI is the research and product arm of **GAMA TRADE d.o.o.**, Žabljak bb, 74230 Usora, Bosnia and Herzegovina
+([gamatrade.ba](https://gamatrade.ba)): 3 employees, SME, EU-adjacent, no external funding. The AI systems here are
+built and operated by that company, not by a separate legal entity.
 
-Contact: renato@gamatrade.ba · [gamai.io](https://gamai.io)
+Contact: renato@gamatrade.ba · [gamai.io](https://gamai.io) · person: [@renatoschust-dot](https://github.com/renatoschust-dot)
