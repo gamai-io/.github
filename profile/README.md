@@ -46,7 +46,7 @@ an independent evaluation.
 ## Bosnian language — the point, not a translation
 
 The Bosnian work lives in the Hugging Face organisation
-[**BH-Language-AI**](https://huggingface.co/BH-Language-AI): **33 models and 42 datasets** ([index on GitHub](https://github.com/gamai-io/bh-language-ai)) — the
+[**BH-Language-AI**](https://huggingface.co/BH-Language-AI): **36 models and 52 datasets** ([index on GitHub](https://github.com/gamai-io/bh-language-ai)) — the
 `agentmujo-*-bos` / `bh-llm-basic` / `bh-agentmujo` families, the `bh-vision-*` OCR line, `bh-speech-asr`, and the
 `bs-*` data mixes (function calling, terminal, safety, DPO, vision OCR, LUMI runs).
 
