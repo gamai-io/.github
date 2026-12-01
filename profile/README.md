@@ -14,11 +14,11 @@ Every number in this organization ships with a command, a date and an N. Index o
 | [`gama-mandate`](https://github.com/gamai-io/mandate) | `1.0.51` | signed commitment, one-shot grant, hash-chained receipt, offline verification; `display_hash`, `executed_parts`, `obligation_id`, second-channel confirmation | 1,045 tests · rebuilds byte-identical from the tag |
 | [`gamai-guard`](https://github.com/gamai-io/gamai-guard) | `1.5.14` | multilingual prompt-injection filter with a false-positive brake | v5 holdout 31/75 = 41.3 % (scenario-clustered 21.3–62.7) · BCS set 33/60 = 55.0 %, 0/30 FP |
 | [`gamai-tripwire`](https://github.com/gamai-io/tripwire) | `0.9.4` | detects an inbound agent by behaviour, not blocklists | 192 tests |
-| [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) | `0.3.6` | claim vs evidence verification, signed receipts, MCP | 43 tests incl. canonicalization properties |
-| [`sigil-profile`](https://github.com/gamai-io/sigil) | `0.22.10` | proof-carrying execution profile: gate, verify, anchor | 46/49 conformance, 3 skips with reasons |
+| [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) | `0.3.9` | claim vs evidence verification, signed receipts, MCP | 43 tests incl. canonicalization properties |
+| [`sigil-profile`](https://github.com/gamai-io/sigil) | `0.22.11` | proof-carrying execution profile: gate, verify, anchor | 46/49 conformance, 3 skips with reasons |
 | [`gamai-plugins`](https://github.com/gamai-io/gamai-plugins) | `0.2.16` | MCP plugins: policy, sandbox, team | 49 tests |
-| [`gamai-trust`](https://github.com/gamai-io/gamai-trust) | `0.4.1` | trust layer; imports `proofgate_runtime`, no vendored copy | 15 tests |
-| [`gama-l`](https://github.com/gamai-io/gama-lang) | `2.0.12` | a small language with types, effects and hash chains | 3,476 tests |
+| [`gamai-trust`](https://github.com/gamai-io/gamai-trust) | `0.4.2` | trust layer; imports `proofgate_runtime`, no vendored copy | 15 tests |
+| [`gama-l`](https://github.com/gamai-io/gama-lang) | `2.0.13` | a small language with types, effects and hash chains | 3,476 tests |
 
 ## Benchmarks and evidence, not marketing
 
