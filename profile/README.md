@@ -4,7 +4,7 @@ We build computer-use models that click the right thing — and the infrastructu
 **checkable**: a claim is recorded, an independent probe looks at the real system, and the verdict is one of
 `CONFIRMED` / `REFUTED` / `UNVERIFIABLE`. Missing evidence never becomes a pass.
 
-Every number in this organization ships with a command, a date and an N. Index of all of them: [gamai.io/benchmarks.html](https://gamai.io/benchmarks.html). If a row does not run, the
+Every number here names its source: a command, a file, or the word **card-reported**. Index of all of them: [gamai.io/benchmarks.html](https://gamai.io/benchmarks.html). If a row does not run, the
 claim is not verified. Per-number status for the CUA line:
 [`cua/CLAIMS.md`](https://github.com/gamai-io/cua/blob/main/CLAIMS.md).
 
@@ -33,7 +33,15 @@ python3 tools/score.py predictions_v7.json   # → n=1581  element-hit 1355/1581
 | [`sigil-profile`](https://github.com/gamai-io/sigil) | `0.22.12` | proof-carrying execution profile: gate, verify, anchor | 46/49 conformance, 3 skips with reasons |
 | [`gamai-plugins`](https://github.com/gamai-io/gamai-plugins) | `0.2.16` | MCP plugins: policy, sandbox, team | 49 tests |
 | [`gamai-trust`](https://github.com/gamai-io/gamai-trust) | `0.4.3` | trust layer; imports `proofgate_runtime`, no vendored copy | 15 tests |
-| [`gama-l`](https://github.com/gamai-io/gama-lang) | `2.0.13` | a small language with types, effects and hash chains (2.0 line; conformance still open) | 3,476 tests |
+| [`gama-l`](https://pypi.org/project/gama-l/) | `2.0.13` | a small language with types, effects and hash chains (2.0 line; conformance still open) | 3,476 tests |
+
+## Open vs commercial
+
+| licence | what it covers |
+|---|---|
+| **Apache-2.0** | `gama-mandate`, `gamai-guard`, `gamai-tripwire`, `sigil-profile`, `proofgate-runtime`, `gama-l`, `cua` |
+| **MIT** | `gamai-plugins`, `claims-lint` |
+| **open-core, commercial** | `gama-decision-os`, `sigil-tenant` — the hosted, multi-tenant layer; the core above is enough to run everything locally |
 
 ## Benchmarks and evidence, not marketing
 
