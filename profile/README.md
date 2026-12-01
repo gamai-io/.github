@@ -11,7 +11,7 @@ Every number in this organization ships with a command, a date and an N. Index o
 
 | package | version | what it does | the number |
 |---|---|---|---|
-| [`gama-mandate`](https://github.com/gamai-io/mandate) | `1.0.56` | signed commitment, one-shot grant, hash-chained receipt, offline verification; `display_hash`, `executed_parts`, `obligation_id`, second-channel confirmation | 1,053 tests · rebuilds byte-identical from the tag |
+| [`gama-mandate`](https://github.com/gamai-io/mandate) | `1.0.57` | signed commitment, one-shot grant, hash-chained receipt, offline verification; `display_hash`, `executed_parts`, `obligation_id`, second-channel confirmation | 1,054 tests · rebuilds byte-identical from the tag |
 | [`gamai-guard`](https://github.com/gamai-io/gamai-guard) | `1.5.15` | multilingual prompt-injection filter with a false-positive brake | v5 holdout 31/75 = 41.3 % (scenario-clustered 21.3–62.7) · BCS set 33/60 = 55.0 %, 0/30 FP |
 | [`gamai-tripwire`](https://github.com/gamai-io/tripwire) | `0.9.6` | detects an inbound agent by behaviour, not blocklists | 192 tests |
 | [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) | `0.3.12` | claim vs evidence verification, signed receipts, MCP | 43 tests incl. canonicalization properties |
