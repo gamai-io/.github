@@ -28,7 +28,7 @@ claim is not verified. Per-number status for the CUA line:
 | [`sigil-profile`](https://github.com/gamai-io/sigil) | `0.22.12` | proof-carrying execution profile: gate, verify, anchor | 46/49 conformance, 3 skips with reasons |
 | [`gamai-plugins`](https://github.com/gamai-io/gamai-plugins) | `0.2.16` | MCP plugins: policy, sandbox, team | 49 tests |
 | [`gamai-trust`](https://github.com/gamai-io/gamai-trust) | `0.4.3` | trust layer; imports `proofgate_runtime`, no vendored copy | 15 tests |
-| [`gama-l`](https://github.com/gamai-io/gama-lang) | `2.0.13` | a small language with types, effects and hash chains | 3,476 tests |
+| [`gama-l`](https://github.com/gamai-io/gama-lang) | `2.0.13` | a small language with types, effects and hash chains (2.0 line; conformance still open) | 3,476 tests |
 
 ## Benchmarks and evidence, not marketing
 
