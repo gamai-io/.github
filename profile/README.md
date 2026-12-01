@@ -8,6 +8,11 @@ Every number in this organization ships with a command, a date and an N. Index o
 claim is not verified. Per-number status for the CUA line:
 [`cua/CLAIMS.md`](https://github.com/gamai-io/cua/blob/main/CLAIMS.md).
 
+```bash
+git clone https://github.com/gamai-io/cua && cd cua
+python3 tools/score.py predictions_v7.json   # → n=1581  element-hit 1355/1581 = 85.71%
+```
+
 ## The result that leads
 
 | | |
