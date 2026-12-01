@@ -12,8 +12,8 @@ Every number in this organization ships with a command, a date and an N. Index o
 | package | version | what it does | the number |
 |---|---|---|---|
 | [`gama-mandate`](https://github.com/gamai-io/mandate) | `1.0.58` | signed commitment, one-shot grant, hash-chained receipt, offline verification; `display_hash`, `executed_parts`, `obligation_id`, second-channel confirmation | 1,056 tests · rebuilds byte-identical from the tag |
-| [`gamai-guard`](https://github.com/gamai-io/gamai-guard) | `1.5.15` | multilingual prompt-injection filter with a false-positive brake | v5 holdout 31/75 = 41.3 % (scenario-clustered 21.3–62.7) · BCS set 33/60 = 55.0 %, 0/30 FP |
-| [`gamai-tripwire`](https://github.com/gamai-io/tripwire) | `0.9.6` | detects an inbound agent by behaviour, not blocklists | 192 tests |
+| [`gamai-guard`](https://github.com/gamai-io/gamai-guard) | `1.5.16` | multilingual prompt-injection filter with a false-positive brake | v5 holdout 31/75 = 41.3 % (scenario-clustered 21.3–62.7) · BCS set 33/60 = 55.0 %, 0/30 FP |
+| [`gamai-tripwire`](https://github.com/gamai-io/tripwire) | `0.9.7` | detects an inbound agent by behaviour, not blocklists | 192 tests |
 | [`proofgate-runtime`](https://github.com/gamai-io/proofgate-runtime) | `0.3.12` | claim vs evidence verification, signed receipts, MCP | 43 tests incl. canonicalization properties |
 | [`sigil-profile`](https://github.com/gamai-io/sigil) | `0.22.12` | proof-carrying execution profile: gate, verify, anchor | 46/49 conformance, 3 skips with reasons |
 | [`gamai-plugins`](https://github.com/gamai-io/gamai-plugins) | `0.2.16` | MCP plugins: policy, sandbox, team | 49 tests |
