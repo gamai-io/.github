@@ -4,8 +4,9 @@ We build computer-use models that click the right thing — and the infrastructu
 **checkable**: a claim is recorded, an independent probe looks at the real system, and the verdict is one of
 `CONFIRMED` / `REFUTED` / `UNVERIFIABLE`. Missing evidence never becomes a pass.
 
-Every number in this organization ships with a command, a date and an N. Index of all of them:
-[VERIFY.md](VERIFY.md). If a row does not run, the claim is not verified.
+Every number in this organization ships with a command, a date and an N. Index of all of them: [gamai.io/benchmarks.html](https://gamai.io/benchmarks.html). If a row does not run, the
+claim is not verified. Per-number status for the CUA line:
+[`cua/CLAIMS.md`](https://github.com/gamai-io/cua/blob/main/CLAIMS.md).
 
 ## The result that leads
 
