@@ -90,3 +90,5 @@ gamAI is the research and product arm of **GAMA TRADE d.o.o.**, Žabljak bb, 742
 built and operated by that company, not by a separate legal entity.
 
 Contact: renato@gamatrade.ba · [gamai.io](https://gamai.io) · person: [@renatoschust-dot](https://github.com/renatoschust-dot)
+
+> **Naming note (2026-12-01).** Product names changed: our receipt/proof layer is **gamAI Receipt** (repos `sigil-profile`, `sigil-tenant`) and our inbound-agent detection is **gamAI Sentinel** (`gamai-tripwire` on PyPI). Repository and package names were kept unchanged so existing links and installs keep working; the brand names are descriptive, not trademarks.
