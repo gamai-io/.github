@@ -19,7 +19,7 @@ python3 tools/score.py predictions_v7.json   # → n=1581  element-hit 1355/1581
 |---|---|
 | **CUA cascade** | **1,355/1,581 = 85.71 %** element-hit on ScreenSpot-Pro (text 92.9 %, icon 74.0 %, 0 parse errors) — [`gamai-io/cua`](https://github.com/gamai-io/cua) ships the raw predictions and a stdlib scorer; `python3 tools/score.py predictions_v7.json` returns the same number |
 | **CUA on a real screen** | **36/40 = 90 %**, JSON 100 %, p50 5.44 s (2 MP, 1×L40S) — 40 desktop tasks with per-row ground truth |
-| **Models** | 27B GUI fine-tune **78.05 %** (+50 % zoom) / **71.73 %** full set (card-reported); 8B at 65.8 % on the 593-item dev shard |
+| **Models** | 27B GUI fine-tune **78.05 %** (+50 % zoom) / **71.73 %** full set, predictions published; 8B at 65.8 % on the 593-item dev shard |
 
 ## What is here (2026-12-01)
 
