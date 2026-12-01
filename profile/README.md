@@ -13,7 +13,7 @@ Every number in this organization ships with a command, a date and an N. Index o
 |---|---|
 | **CUA cascade** | **1,355/1,581 = 85.71 %** element-hit on ScreenSpot-Pro (text 92.9 %, icon 74.0 %, 0 parse errors) — [`gamai-io/cua`](https://github.com/gamai-io/cua) ships the raw predictions and a stdlib scorer; `python3 tools/score.py predictions_v7.json` returns the same number |
 | **CUA on a real screen** | **36/40 = 90 %**, JSON 100 %, p50 5.44 s (2 MP, 1×L40S) — 40 desktop tasks with per-row ground truth |
-| **Models** | 27B GUI fine-tune **78.05 %** (+50 % zoom) / **71.73 %** full set; 8B at 64.5 % on a 400-item subset |
+| **Models** | 27B GUI fine-tune **78.05 %** (+50 % zoom) / **71.73 %** full set (card-reported); 8B at 64.5 % on a 400-item subset (as-recorded) |
 
 ## What is here (2026-12-01)
 
