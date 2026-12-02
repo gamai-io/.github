@@ -44,12 +44,21 @@ are listed per item on Hugging Face.
 
 ## Language
 
-37 models and 52 datasets for Bosnian, Croatian and Serbian under
+53 models and 64 datasets for Bosnian, Croatian and Serbian under
 [BH-Language-AI](https://huggingface.co/BH-Language-AI), with a BCS evaluation set in `bs/hr/sr`.
 
 ## Contact
 
 admin@gamai.io · [gamai.io](https://gamai.io) (English) · [gamabalkan.io](https://gamabalkan.io) (Bosnian)
 
-*Snapshot 1 December 2026 · 29 active public repositories · 2 stars · 0 forks. The cascade runs over open-weight
+*Snapshot 1 December 2026 · 34 active public repositories · 2 stars · 0 forks. The cascade runs over open-weight
 Qwen 3.5 bases (8B/27B/32B); router, adapter and evaluation are ours.*
+## Elsewhere
+
+- **Site** — https://gamai.io
+- **Hugging Face** — https://huggingface.co/BH-Language-AI
+- **PyPI** — https://pypi.org/user/gamai-io/
+- **dev.to** — https://dev.to/renatoschustdot
+- **X** — https://x.com/gamai_io
+- **LinkedIn** — https://www.linkedin.com/company/gamai-io/
+- **ScreenSpot-Pro leaderboard** — https://gui-agent.github.io/grounding-leaderboard
