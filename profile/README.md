@@ -9,7 +9,7 @@ below names a repository and a command.
 
 | Repository | Role | Reproduce |
 |---|---|---|
-| **[cua](https://github.com/gamai-io/cua)** | GUI grounding model + benchmark: **1,355/1,581 = 85.71 %** ScreenSpot-Pro, 36/40 real desktop | `python3 tools/score.py predictions_v7.json` |
+| **[cua](https://github.com/gamai-io/cua)** | GUI grounding model + benchmark: **1,355/1,581 = 85.71 %** ScreenSpot-Pro — **GAMA-Cascade on the [official leaderboard](https://gui-agent.github.io/grounding-leaderboard)**; 36/40 real desktop | `python3 tools/score.py predictions_v7.json` |
 | **[gama-mandate](https://github.com/gamai-io/gama-mandate)** | signed commitment per action, hash chain, offline verify (PyPI 1.0.58) | `pip install gama-mandate && python3 tools/claims.py --check` |
 | **[evidence-first-agent-runtime](https://github.com/gamai-io/evidence-first-agent-runtime)** | the harness: proofgate, agent-immunity, crossnode-bench | see the repo's runbook |
 
