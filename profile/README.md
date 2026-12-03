@@ -51,8 +51,10 @@ are listed per item on Hugging Face.
 
 admin@gamai.io · [gamai.io](https://gamai.io) (English) · [gamabalkan.io](https://gamabalkan.io) (Bosnian)
 
-*Snapshot 1 December 2026 · 34 active public repositories · 2 stars · 0 forks. The cascade runs over open-weight
-Qwen 3.5 bases (8B/27B/32B); router, adapter and evaluation are ours.*
+*Snapshot 3 December 2026 · 32 active public repositories (4 more are archived and stay archived) · the
+cascade runs over open-weight Qwen 3.5 bases (8B/27B/32B); router, adapter and evaluation are ours. Count with
+`gh repo list gamai-io --visibility public` - archived repositories are excluded on purpose, because a
+repository we stopped maintaining is not a claim that it works.*
 ## Elsewhere
 
 - **Site** — https://gamai.io
