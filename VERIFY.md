@@ -27,7 +27,7 @@ table is not hand-maintained any more, because hand-maintained counts drift — 
 | `gama-hifz` | — | `python -m pytest -q` | 11 passed | verified |
 | `gama-l` | — | `python -m pytest` | 3476 passed | verified |
 | `gama-lumi-bench` | — | `python -m pytest -q` | 5 passed | verified |
-| `gama-mandate` | 1.0.59 | `python -m pytest -q` | 1065 passed | verified |
+| `gama-mandate` | 1.0.60 | `python -m pytest -q` | 1067 passed, 5 skipped | verified |
 | `gama-offline` | — | `python -m pytest -q` | 32 passed | verified |
 | `gama-sandbox` | — | `bash tests/smoke.sh` | 18 passed, 0 failed (shell) | verified |
 | `gamabalkan-site` | — | — | static HTML, no assertions | not verified |
@@ -35,7 +35,7 @@ table is not hand-maintained any more, because hand-maintained counts drift — 
 | `gamai-evals` | — | `python -m pytest -q` | 16 passed | verified |
 | `gamai-guard` | 1.5.17 | `python -m pytest -q` | 89 passed | verified |
 | `gamai-plugins` | 0.2.17 | `python -m pytest -q` | 49 passed | verified |
-| `gamai-tripwire` | 0.9.8 | `python -m pytest -q` | 208 passed | verified |
+| `gamai-tripwire` | 0.9.9 | `python -m pytest -q` | 208 passed | verified |
 | `gamai-trust` | 0.4.5 | `python -m pytest -q` | 21 passed | verified |
 | `gnp-trust` | — | `python -m pytest -q` | 66 passed | verified |
 | `one-skeleton-two-apps` | — | `python3 run_demo.py` | demo: 2 CONFIRMED / 1 REFUTED | verified |
