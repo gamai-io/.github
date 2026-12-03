@@ -23,7 +23,7 @@ table is not hand-maintained any more, because hand-maintained counts drift — 
 | `evidence-gate-runtime` | — | `python3 tests/run_tests.py` | 14 tests, 2 skipped | verified |
 | `gama-decision-os` | 1.2.2 | `python -m pytest` | 27 passed | verified |
 | `gama-fastpath` | — | `python -m pytest -q` | 40 passed | verified |
-| `gama-floor-copilot` | — | `python -m pytest -q` | 7 passed | verified |
+| `gama-floor-copilot` | 0.2.0 | `python -m pytest -q` | 19 passed (the 7-test skeleton merged with sync-20261119) | verified |
 | `gama-hifz` | — | `python -m pytest -q` | 11 passed | verified |
 | `gama-l` | — | `python -m pytest` | 3476 passed | verified |
 | `gama-lumi-bench` | — | `python -m pytest -q` | 5 passed | verified |
