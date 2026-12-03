@@ -19,7 +19,7 @@ table is not hand-maintained any more, because hand-maintained counts drift — 
 | `cua` | — | `python -m pytest -q` | 12 passed | verified |
 | `dag` | — | `python -m pytest -q` | 6 passed | verified |
 | `dsc` | 0.1.0 | `python -m pytest -q` | 243 passed | verified |
-| `evidence-first-agent-runtime` | 0.4.0 | `python -m pytest -q` | 29 passed | verified |
+| `evidence-first-agent-runtime` | 0.4.0 | `pip install -r requirements-vendored.txt && python -m pytest -q` | 39 passed, 0 skipped | verified |
 | `evidence-gate-runtime` | — | `python3 tests/run_tests.py` | 14 tests, 2 skipped | verified |
 | `gama-decision-os` | 1.2.2 | `python -m pytest` | 27 passed | verified |
 | `gama-fastpath` | — | `python -m pytest -q` | 40 passed | verified |
@@ -36,12 +36,12 @@ table is not hand-maintained any more, because hand-maintained counts drift — 
 | `gamai-guard` | 1.5.17 | `python -m pytest -q` | 89 passed | verified |
 | `gamai-plugins` | 0.2.17 | `python -m pytest -q` | 49 passed | verified |
 | `gamai-tripwire` | 0.9.8 | `python -m pytest -q` | 208 passed | verified |
-| `gamai-trust` | 0.4.4 | `python -m pytest -q` | 15 passed | verified |
+| `gamai-trust` | 0.4.5 | `python -m pytest -q` | 21 passed | verified |
 | `gnp-trust` | — | `python -m pytest -q` | 66 passed | verified |
 | `one-skeleton-two-apps` | — | `python3 run_demo.py` | demo: 2 CONFIRMED / 1 REFUTED | verified |
 | `polymorph` | 0.1.0 | `python3 tests/run_tests.py` | 15 passed | verified |
 | `polyscope` | 0.1.0 | `python -m pytest -q` | 11 passed | verified |
-| `proofgate-runtime` | 0.3.13 | `python -m pytest -q` | 43 passed | verified |
+| `proofgate-runtime` | 0.3.14 | `python -m pytest -q` | 53 passed | verified |
 | `risk-calib` | — | `python -m pytest -q` | 4 passed | verified |
 | `sigil-profile` | 0.22.14 | `python -m pytest -q` | 18 passed | verified |
 | `sigil-tenant` | — | `python -m pytest -q` | 10 passed | verified |
