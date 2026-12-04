@@ -35,10 +35,10 @@ product names are descriptive, not trademarks.
 
 No SOC 2, no ISO 27001, no independent pentest, no third-party evaluation, no SLA, one maintainer. Where a number
 is unfinished it says so (see `cua/CLAIMS.md`, which lists the values we withdrew because we could not reproduce
-them, and `floor-copilot`, which verifies **31 of 40** real supplier invoices (the other 9 are refused with a
-stated reason, and 20 of the 60 PDFs are delivery notes with no VAT line). That number is internal
-consistency - the printed net, VAT and total add up - not a hand-checked transcription score, and the repo
-says so.)
+them, and `floor-copilot`, which verifies **35 of 35** real supplier invoices that carry a totals block. Of the
+60 PDFs in the corpus, 20 are delivery notes with no VAT line and 5 have no totals block at all; the repo
+reports those as `no-totals` instead of counting them as failures. That number is internal consistency - the
+printed net, VAT and total add up at 17 % - not a hand-checked transcription score, and the repo says so.)
 
 ## Licences
 
