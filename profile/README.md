@@ -35,7 +35,10 @@ product names are descriptive, not trademarks.
 
 No SOC 2, no ISO 27001, no independent pentest, no third-party evaluation, no SLA, one maintainer. Where a number
 is unfinished it says so (see `cua/CLAIMS.md`, which lists the values we withdrew because we could not reproduce
-them, and `floor-copilot`, which passes on synthetic invoices and not yet on real PDFs).
+them, and `floor-copilot`, which verifies **31 of 40** real supplier invoices (the other 9 are refused with a
+stated reason, and 20 of the 60 PDFs are delivery notes with no VAT line). That number is internal
+consistency - the printed net, VAT and total add up - not a hand-checked transcription score, and the repo
+says so.)
 
 ## Licences
 
