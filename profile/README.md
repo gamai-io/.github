@@ -62,7 +62,7 @@ repository we stopped maintaining is not a claim that it works.*
 
 - **Site** — https://gamai.io
 - **Hugging Face** — https://huggingface.co/BH-Language-AI
-- **PyPI** — https://pypi.org/user/gamai-io/
+- **PyPI** — https://pypi.org/user/gamai/
 - **dev.to** — https://dev.to/renatoschustdot
 - **X** — https://x.com/gamai_io
 - **LinkedIn** — https://www.linkedin.com/company/gamai-io/
