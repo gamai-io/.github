@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://gamai.io/.well-known/security.txt
+    about: Do not open a public issue for a vulnerability that lets someone forge evidence. Use the contact in security.txt.
+  - name: Verify a release yourself
+    url: https://gamai.io/verify.html
+    about: Check a .gamab bundle in the browser, without installing anything.
+  - name: Published versions and provenance
+    url: https://pypi.org/project/gama-l/
+    about: Every wheel carries a signed provenance statement; the release files are Sigstore-signed too.

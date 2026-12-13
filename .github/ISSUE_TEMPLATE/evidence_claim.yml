@@ -1,0 +1,68 @@
+name: Evidence claim (the tool said "ok" and it was not)
+description: A receipt, bundle, closing or gate result asserted something the artefacts do not support
+title: "[evidence] "
+labels: ["correctness", "trust-layer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the report we care about most. The product's only real promise is that a failure is visible:
+        a changed byte is reported, a truncated chain is not called "ok", a refused action leaves a record.
+        If any of that is untrue, that is a security-relevant bug.
+
+        Do **not** paste real private keys or personal data. A redacted reproduction is enough; if the
+        problem only appears with a specific key type, say which one and generate a throwaway pair.
+  - type: dropdown
+    id: artefact
+    attributes:
+      label: What asserted the wrong thing
+      options:
+        - "`receipt verify` on a ledger"
+        - "`receipt audit` with an anchor"
+        - "`receipt verify-bundle` / `.gamab`"
+        - "`verify.html` in the browser"
+        - "`receipt close` / `close-verify` / `journal-lock`"
+        - "decision gate (allow/sandbox/ask/deny)"
+        - "delegation or mandate check"
+        - "something else (describe it)"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "gama-l 3.36.4"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps that produce the evidence
+      description: Numbered; each step should be a command a stranger can run.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: assertion
+    attributes:
+      label: What the tool claimed
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: truth
+    attributes:
+      label: What the artefacts actually say
+      description: The byte you changed, the record you removed, the anchor you compared against.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Disclosure
+      options:
+        - label: This is not an undisclosed vulnerability in someone else's system.
+          required: true
+        - label: I have removed secrets and personal data from the reproduction.
+          required: true

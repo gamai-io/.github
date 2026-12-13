@@ -1,0 +1,57 @@
+name: Bug report
+description: Something behaves differently than the documentation says
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep this to facts we can reproduce. If you are reporting a **false claim** — the tool printed
+        "ok" while something was wrong — use the *Evidence claim* template instead; that one is treated as a
+        correctness bug in the trust layer.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `pip show <package>` or the commit you are on.
+      placeholder: "gama-l 3.36.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: python
+    attributes:
+      label: Python
+      options: ["3.10", "3.11", "3.12", "3.13", "other"]
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command and input
+      description: The smallest command that shows the problem, plus the input file if it is not secret.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Paste it in full rather than describing it. Redact secrets, keep the shape.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: I am not including private keys, tokens, or personal data.
+          required: true
