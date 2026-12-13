@@ -1,6 +1,6 @@
 # License matrix
 
-Every public artifact states its license explicitly. Core trust-layer repos are Apache-2.0; some companion/experimental repos are MIT. `gama-lang` is proprietary and is not part of the OSS core.
+Every public artifact states its license explicitly. Core trust-layer repos are Apache-2.0; some companion/experimental repos are MIT. `gama-lang` is Apache-2.0 like the rest of the core; no public artifact of ours is proprietary.
 
 | Repository | SPDX |
 | --- | --- |
