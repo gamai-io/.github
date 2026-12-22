@@ -67,3 +67,6 @@ repository we stopped maintaining is not a claim that it works.*
 - **X** — https://x.com/gamai_io
 - **LinkedIn** — https://www.linkedin.com/company/gamai-io/
 - **ScreenSpot-Pro leaderboard** — https://gui-agent.github.io/grounding-leaderboard
+- **ORCID** — https://orcid.org/0009-0007-2572-9841
+- **OpenAlex** — https://openalex.org/A5160484440
+- **Zenodo (DOI)** — https://doi.org/10.5281/zenodo.23920505
