@@ -12,12 +12,12 @@ machine. Around it: **Decision OS**, **Mandate / Receipt**, **CUA / CUA+** and *
 | **[GAMACODE — gama-harness](https://github.com/gamai-io/gama-harness)** | Free, self-hosted AI agent: **61 tools**, BYOK **8 providers**, local UI/PWA, streaming, sessions, MCP gateway + ACP stdio, approvals, secret redaction. Apache-2.0; **active development (beta)**, v1.63.7 | `pip install gama-harness` · [site](https://gamai.io/gamacode-en.html) · [PyPI](https://pypi.org/project/gama-harness/) · [HF Space](https://huggingface.co/spaces/BH-Language-AI/gamacode) |
 | **[cua](https://github.com/gamai-io/cua)** | GUI grounding model + benchmark: **1,355/1,581 = 85.71 %** ScreenSpot-Pro — **GAMA-Cascade on the [official leaderboard](https://gui-agent.github.io/grounding-leaderboard)**; raw predictions + scorer | `python3 tools/score.py predictions_v7.json` |
 | **[gama-mandate](https://github.com/gamai-io/gama-mandate)** | Signed commitment per action, one-shot grants, hash chain, offline verify (PyPI `gama-mandate` 1.2.2) | `pip install gama-mandate && python3 tools/claims.py --check` |
-| **[gamacua](https://github.com/gamai-io/gamacua)** | **CUA+ (in development):** verified desktop actions over MCP — 9 tools, hash-chained receipt per click, offline verify (v0.1.8) | `pip install gamacua` |
+| **[gama-cua](https://github.com/gamai-io/gama-cua)** | **CUA+ (in development):** one repo for the HC/2 desktop daemon, verified desktop actions over MCP (12 tools, v1.0.0, receipts, 5 NOCA-inspired controls) and ScreenSpot-Pro 85.71 % grounding evidence (formerly `gamacua` + `hc2` + `cua` runtime) | `pip install gamacua` (PyPI alias) · `github.com/gamai-io/gama-cua` |
 
 GAMACODE is **the harness that does not lie about being done**: Decision OS decides before the tool call,
 Mandate binds one approval to the exact effect, and SIGIL records a receipt anyone can verify offline.
 Benchmarks in [docs/BENCHMARKS.md](https://github.com/gamai-io/gama-harness/blob/main/docs/BENCHMARKS.md) are
-measured on the full development harness (not the 51-tool public build), with small-sample caveats and no
+measured on the full development harness (not the 61-tool public build), with small-sample caveats and no
 independent audit.
 
 ## How to read this organisation
@@ -25,7 +25,7 @@ independent audit.
 Every repository is one of three things, and the description says which:
 
 - **Product** — code meant to run inside someone else's stack: `gama-harness` (GAMACODE), `gama-mandate`,
-  `gamai-tripwire`, `proofgate-runtime`, `gama-decision-os`, `dsc`, `gamacua`.
+  `gamai-tripwire`, `proofgate-runtime`, `gama-decision-os`, `dsc`, `gama-cua` (formerly `gamacua`).
 - **Benchmark** — something that measures: `cua`, `agent-authz-bench`, `crossnode-bench`, `gamai-evals`,
   `claims-lint`.
 - **Experiment** — written to answer one question, kept public on purpose: `polymorph`, `gama-cell`,
@@ -35,8 +35,8 @@ Every repository is one of three things, and the description says which:
 
 `GAMACODE` → `gama-harness` · `gamAI Receipt` → `sigil-profile`, `sigil-tenant` · `gamAI Sentinel` →
 `gamai-tripwire` (PyPI) · `gamAI Mandate` → `gama-mandate` · `gamAI Decision OS` → `gama-decision-os` ·
-`CUA+` (in development) → `gamacua`. Repository and package names were kept unchanged so links and installs
-keep working; the product names are descriptive, not trademarks.
+`CUA+` (in development) → `gama-cua` (formerly `gamacua`; includes `hc2`). Existing PyPI `gamacua` installs and
+the MCP registry name `io.github.gamai-io/gamacua` keep working (alias); the product names are descriptive, not trademarks.
 
 ## What we do not have
 
