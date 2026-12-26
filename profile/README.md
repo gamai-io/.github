@@ -9,7 +9,7 @@ machine. Around it: **Decision OS**, **Mandate / Receipt**, **CUA / CUA+** and *
 
 | Repository | Role | Get it / reproduce |
 |---|---|---|
-| **[GAMACODE — gama-harness](https://github.com/gamai-io/gama-harness)** | Free, self-hosted AI agent: **61 tools**, BYOK **8 providers**, local UI/PWA, streaming, sessions, MCP gateway + ACP stdio, approvals, secret redaction. Apache-2.0; **active development (beta)**, v1.65.2 | `pip install gama-harness` · [site](https://gamai.io/gamacode-en.html) · [PyPI](https://pypi.org/project/gama-harness/) · [HF Space](https://huggingface.co/spaces/BH-Language-AI/gamacode) |
+| **[GAMACODE — gama-harness](https://github.com/gamai-io/gama-harness)** | Free, self-hosted AI agent: **66 tools**, BYOK **8 providers**, local UI/PWA, streaming, sessions, MCP gateway + ACP stdio, approvals, secret redaction. Apache-2.0; **active development (beta)**, v1.65.2 | `pip install gama-harness` · [site](https://gamai.io/gamacode-en.html) · [PyPI](https://pypi.org/project/gama-harness/) · [HF Space](https://huggingface.co/spaces/BH-Language-AI/gamacode) |
 | **[cua](https://github.com/gamai-io/cua)** | GUI grounding model + benchmark: **1,355/1,581 = 85.71 %** ScreenSpot-Pro — **GAMA-Cascade on the [official leaderboard](https://gui-agent.github.io/grounding-leaderboard)**; raw predictions + scorer | `python3 tools/score.py predictions_v7.json` |
 | **[gama-mandate](https://github.com/gamai-io/gama-mandate)** | Signed commitment per action, one-shot grants, hash chain, offline verify (PyPI `gama-mandate` 1.2.2) | `pip install gama-mandate && python3 tools/claims.py --check` |
 | **[gama-cua](https://github.com/gamai-io/gama-cua)** | **CUA+ (in development):** one repo for the HC/2 desktop daemon, verified desktop actions over MCP (12 tools, v1.0.0, receipts, 5 NOCA-inspired controls) and ScreenSpot-Pro 85.71 % grounding evidence (formerly `gamacua` + `hc2` + `cua` runtime) | `pip install gamacua` (PyPI alias) · `github.com/gamai-io/gama-cua` |
@@ -17,7 +17,7 @@ machine. Around it: **Decision OS**, **Mandate / Receipt**, **CUA / CUA+** and *
 GAMACODE is **the harness that does not lie about being done**: Decision OS decides before the tool call,
 Mandate binds one approval to the exact effect, and SIGIL records a receipt anyone can verify offline.
 Benchmarks in [docs/BENCHMARKS.md](https://github.com/gamai-io/gama-harness/blob/main/docs/BENCHMARKS.md) are
-measured on the full development harness (not the 61-tool public build), with small-sample caveats and no
+measured on the full development harness (not the 66-tool public build), with small-sample caveats and no
 independent audit.
 
 ## How to read this organisation
@@ -25,7 +25,7 @@ independent audit.
 Every repository is one of three things, and the description says which:
 
 - **Product** — code meant to run inside someone else's stack: `gama-harness` (GAMACODE), `gama-mandate`,
-  `gamai-tripwire`, `proofgate-runtime`, `gama-decision-os`, `dsc`, `gama-cua` (formerly `gamacua`).
+  `gamai-tripwire`, `proofgate-runtime`, `gama-decision-os`, `dsc`, `gama-cua` (formerly `gamacua`; PyPI `gamacua` alias).
 - **Benchmark** — something that measures: `cua`, `agent-authz-bench`, `crossnode-bench`, `gamai-evals`,
   `claims-lint`.
 - **Experiment** — written to answer one question, kept public on purpose: `polymorph`, `gama-cell`,
@@ -62,7 +62,7 @@ including models trained from scratch and fine-tuned agents.
 
 admin@gamai.io · [gamai.io](https://gamai.io) (English) · [gamabalkan.io](https://gamabalkan.io) (Bosnian)
 
-*Snapshot 23 December 2026 · 42 public repositories in the organisation · the CUA cascade runs over open-weight
+*Snapshot 26 December 2026 · 48 public repositories in the organisation · the CUA cascade runs over open-weight
 Qwen 3.5 bases (8B/27B/32B); router, adapter and evaluation are ours. Count with
 `gh repo list gamai-io --visibility public` - archived repositories are excluded on purpose, because a
 repository we stopped maintaining is not a claim that it works.*
