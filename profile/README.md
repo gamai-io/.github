@@ -62,7 +62,7 @@ including models trained from scratch and fine-tuned agents.
 
 admin@gamai.io · [gamai.io](https://gamai.io) (English) · [gamabalkan.io](https://gamabalkan.io) (Bosnian)
 
-*Snapshot 26 December 2026 · 48 public repositories in the organisation · the CUA cascade runs over open-weight
+*Snapshot 26 December 2026 · 43 public repositories in the organisation (38 active, 5 archived) · the CUA cascade runs over open-weight
 Qwen 3.5 bases (8B/27B/32B); router, adapter and evaluation are ours. Count with
 `gh repo list gamai-io --visibility public` - archived repositories are excluded on purpose, because a
 repository we stopped maintaining is not a claim that it works.*
